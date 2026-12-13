@@ -1,0 +1,191 @@
+================================================================================
+DEEPRMVSA-INVFLOW RESEARCH CODE LICENSE
+Non-Commercial Academic Research Code Access and Use License
+非商业学术研究代码访问与使用许可
+Version 1.0 | 13 December 2026
+================================================================================
+
+Associated manuscript / 关联论文
+Downlinking representations, not pixels: Analysis-ready onboard compression of
+hyperspectral Earth observations
+
+Associated repository / 配套仓库
+https://github.com/lijun471/DeepRMVSA-InvFlow
+
+================================================================================
+ENGLISH TERMS
+================================================================================
+
+1. COVERED MATERIALS
+
+These terms apply to the source code, scripts and accompanying technical
+documentation in a version of the repository that includes this file, to the
+extent the relevant rights holders have authority to license those materials
+(the “Code”). Third-party material and separately archived data retain their
+own terms. The copyright and other rights in the Code remain with their
+respective rights holders.
+
+2. AUTHORIZED ACCESS AND GRANT
+
+Subject to these terms, the relevant rights holders grant an authorized
+recipient a limited, royalty-free, non-exclusive, non-transferable and
+non-sublicensable right to use the Code for the purposes in Section 3. Access
+is limited to the approved recipients, version, purpose and any approved
+duration. A repository URL or an access link does not extend authorization.
+All rights not expressly granted are reserved.
+
+3. PERMITTED USE AND LOCAL MODIFICATIONS
+
+Authorized recipients may download, inspect, execute and locally modify the
+Code for non-commercial academic research, experimental reproduction, method
+comparison, results verification or editorial and peer review of the
+associated manuscript. They may keep a reasonable number of working copies
+and backups under access control and use their local modifications for these
+same purposes. Modifying the Code locally does not authorize sharing the
+original or modified Code. Use of the separate Source Data requires the
+applicable data authorization.
+
+4. COMMERCIAL USE
+
+This license grants no permission for commercial use. Commercial use includes
+developing or validating a commercial product or service, paid consulting,
+commercially commissioned development, fee-based evaluation, or production use
+for commercial benefit. The nature and intended use of the work determine
+whether the use is commercial. Commercial use requires prior written
+permission from the relevant rights holders.
+
+5. REDISTRIBUTION AND ACCESS CONTROLS
+
+Without prior written permission from the relevant rights holders, a recipient
+may not sell, sublicense, transfer, redistribute, post or mirror the Code,
+in whole or in part, in source, compiled or modified form. This includes
+sharing via repositories, forks, archives, attachments and services that make
+the Code accessible to other people. A recipient may use a shared work space
+only for approved purposes and with access limited to authorized recipients.
+Recipients must take reasonable steps to protect local copies, backups and
+credentials. Report unintended disclosure to the corresponding authors.
+
+6. EDITORIAL AND PEER REVIEW
+
+The rights holders may provide controlled access to editors, reviewers and
+independent validators for the manuscript's assessment. Authorized reviewers
+may run and inspect the Code and report findings to the journal through its
+review process, subject to applicable confidentiality conditions. Any use
+outside that assessment requires authorization for the new purpose.
+
+7. RESULTS, CITATION AND NOTICES
+
+Subject to applicable confidentiality and data terms, a recipient may report
+non-commercial scientific findings, aggregate metrics or a description of
+the method. This does not permit publication of the Code, code excerpts,
+restricted data or access credentials. Cite the accompanying manuscript and
+identify the version of the Code used. Preserve attribution, rights notices
+and this license in authorized copies. Citation does not imply endorsement.
+
+8. THIRD-PARTY COMPONENTS AND DATA
+
+Dependencies, libraries and other third-party materials are governed by their
+respective terms and notices. This license does not change those terms or
+grant rights in the separately deposited Source Data. Check the data terms
+before accessing, using or sharing any data-derived material.
+
+9. END OF AUTHORIZATION
+
+Authorization ends when the approved duration expires or the recipient
+breaches these terms. The recipient must stop using and sharing the Code and
+remove copies under their control as soon as reasonably practicable. Copies
+required by law or retained temporarily in routine backups must remain
+access-controlled and may be used only as legally required.
+
+10. AVAILABILITY, WARRANTY AND LIABILITY
+
+To the extent permitted by applicable law, the Code is provided as is, without
+warranties, including fitness for a particular purpose or the ability to
+reproduce a particular result. The rights holders have no obligation to
+maintain the Code or provide support and are not liable for loss arising from
+use or inability to use the Code to the extent legally permitted. Nothing in
+these terms limits rights or liability that cannot lawfully be limited.
+
+11. PERMISSION REQUESTS
+
+Contact the corresponding authors named in the manuscript, Jun Li and Xian
+Sun, for access, commercial use, redistribution or any other use outside this
+license. State the version, intended use, intended recipients and requested
+scope. Any separate permission applies within the scope approved in writing by
+the relevant rights holders.
+
+================================================================================
+中文条款
+================================================================================
+
+1. 适用材料
+
+本许可适用于随附本文件的仓库版本中，相关权利人有权许可的源代码、脚本和技术说明
+（以下统称「代码」）。第三方材料和单独存档的数据各自适用其条款。代码的著作权及
+其他相关权利仍归相应权利人所有。
+
+2. 访问与授权
+
+在遵守本条款的前提下，相关权利人授予获准接收者一项有限的、免许可费、非独占、
+不可转让且不可再许可的使用权，仅限第 3 条所列用途。授权限于获准的人员、版本、
+用途和适用期限。知悉仓库地址或取得访问链接均不扩大授权范围。本许可未明确授予
+的权利由相应权利人保留。
+
+3. 允许使用及本地修改
+
+经授权可为非商业学术研究、实验复现、方法比较、结果核验，或者关联稿件的编辑审查
+与同行评审，下载、查阅、运行和本地修改代码。为这些用途可以在受控环境中保留合理
+数量的工作副本及备份，并使用本地修改版本。获准本地修改不构成分享原版或修改版
+的授权。使用单独存档的源数据须遵守相应的数据授权。
+
+4. 商业使用
+
+本许可不授予商业使用权。商业使用包括开发或验证商业产品或服务、有偿咨询、商业
+委托开发、收费评测，或为商业利益进行生产部署。是否构成商业使用取决于实际目的
+及成果用途。商业使用须事先取得相关权利人的书面许可。
+
+5. 再分发与访问控制
+
+未经相关权利人事先书面许可，接收者不得出售、再许可、转让、再分发、公开发布或
+镜像全部或部分代码，限制同样适用于源码、编译版和修改版。不得通过仓库、分叉、
+压缩包、附件或在线服务向其他人员提供代码。仅可为已批准的用途使用共享工作区，
+且访问须限于获准接收者。接收者应合理保护本地副本、备份与凭据。如发现误分享或
+意外泄露，应通知通信作者。
+
+6. 编辑审查与同行评审
+
+相关权利人可为稿件评估向编辑、审稿人及独立核验人员提供受控访问。获准人员可在
+适用的保密条件下查阅和运行代码，并按期刊评审流程报告发现。将代码用于该次评估
+以外的目的，须就新用途另行取得授权。
+
+7. 学术成果、引用和权利声明
+
+在符合评审保密要求和适用数据条款的前提下，可以报告非商业科研发现、汇总指标及
+方法说明。该权利不包括公布代码、代码片段、受限数据或访问凭据。应引用配套论文
+并标明实际使用的代码版本。在获准副本中应保留署名、权利声明和本许可。引用不代表
+作者或机构认可或背书。
+
+8. 第三方组件与数据
+
+依赖项、库及其他第三方材料适用其各自的许可或权利声明。本许可不改变这些条款，
+也不授予对单独存档的源数据的权利。访问、使用或分享数据衍生材料前，应核对数据
+相关条款。
+
+9. 授权终止
+
+批准的使用期限届满或接收者违反本条款时，授权终止。接收者须停止使用与分享代码，
+并在合理可行的时间内清除其控制范围内的副本。依法须留存的副本或日常备份中暂时
+无法清除的副本须继续限制访问，且仅可为履行法定义务使用。
+
+10. 可用性、保证和责任
+
+在适用法律允许的范围内，代码按现状提供。相关权利人不保证代码适用于特定目的
+或能够复现特定结果，无义务继续维护代码或提供技术支持，并在法律允许的范围内
+不承担因使用或无法使用代码产生的损失。依法不得排除或限制的权利或责任不受本条
+影响。
+
+11. 联系及另行授权
+
+访问申请、商业使用、再分发或其他超出本许可范围的请求，请联系论文列明的通信
+作者 Jun Li 和 Xian Sun，并说明所用版本、用途、拟提供的对象和所需授权范围。
+另行授权以相关权利人书面批准的范围为限。

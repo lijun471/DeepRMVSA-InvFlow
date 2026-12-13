@@ -39,4 +39,4 @@ python reproduce.py --data-root ./SourceData --output-dir ./outputs --dpi 144
 
 每张图使用的数据可以在[图件与数据对应表](docs/figure-sources.csv)中查到。Fig. 3c 的结论对应依据前期结果形成的固定 20 景开发队列。SD4 探索账本记录全部 30 景推扫实验，其中 `in_20_scene_group` 标记 PSNR 排名前 20 的场景，同分依次按 SAM 升序和场景编号排序。Fig. 2 代表场景的展示规则另见复现指南。
 
-使用代码时请参照 [`CITATION.cff`](CITATION.cff)，引用研究结果时请引用配套论文。获取源数据或申请代码使用许可，请联系通讯作者 Jun Li 和 Xian Sun。使用数据时请查阅数据提供方随附的条款。
+使用代码时请参照 [`CITATION.cff`](CITATION.cff)，引用研究结果时请引用配套论文。[中英文代码许可](LICENSE.txt)允许经授权开展非商业研究和评审，商业使用与再分发须事先取得书面许可。获取受限源数据或申请其他代码使用权限，请联系通信作者 Jun Li 和 Xian Sun。源数据适用随附的数据条款。

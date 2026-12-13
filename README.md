@@ -48,4 +48,4 @@ The corresponding authors provide the matching archive for review. The [figure-t
 
 ## Citation, access and licensing
 
-Use [`CITATION.cff`](CITATION.cff) to cite the reproduction code. For the research results, cite the accompanying manuscript. For archive access or permission to reuse the code, contact the corresponding authors, Jun Li and Xian Sun. Consult the terms supplied with any dataset you receive.
+Use [`CITATION.cff`](CITATION.cff) to cite the reproduction code. For the research results, cite the accompanying manuscript. The [research code license](LICENSE.txt) permits authorized non-commercial research and review. Commercial use and redistribution require prior written permission. For controlled archive access or additional code permissions, contact the corresponding authors, Jun Li and Xian Sun. The accompanying Source Data has separate terms.
