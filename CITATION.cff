@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite this repository for the reproduction code and the accompanying manuscript for the research results."
+type: software
+title: "Downlinking representations, not pixels: Analysis-ready onboard compression of hyperspectral Earth observations — figure and table reproduction code"
+authors:
+  - family-names: Li
+    given-names: Jun
+  - family-names: Chen
+    given-names: Jinrong
+  - family-names: Liang
+    given-names: Lianhui
+  - family-names: Zeng
+    given-names: Zhaozhao
+  - family-names: Sun
+    given-names: Xian
+  - family-names: Yang
+    given-names: Lina
+  - family-names: Wang
+    given-names: Lizhe
+  - family-names: Plaza
+    given-names: Antonio
+  - family-names: Xiao
+    given-names: Jianzhuang
+repository-code: "https://github.com/lijun471/DeepRMVSA-InvFlow"
