@@ -1,0 +1,124 @@
+{
+  "protocol_id": "DeepRMVSA-InvFlow-R3-nonnegative-paired-pilot-v1",
+  "protocol_version": "1.0.0",
+  "date_frozen": "2026-11-20",
+  "experiment_type": "formal_paired_pilot",
+  "scope": "R3_global only; IFC1; q8; round 3; no R5, no new bitrate, no new scene",
+  "scientific_status": "small-scale paired mechanism test; not a confirmatory multi-scene benchmark",
+  "scenes": [
+    {"scene": "EMIT-03", "role": "high_projection_change"},
+    {"scene": "EMIT-04", "role": "high_projection_change"},
+    {"scene": "EMIT-09", "role": "high_projection_change"},
+    {"scene": "EMIT-13", "role": "high_projection_change"},
+    {"scene": "EMIT-17", "role": "high_projection_change"},
+    {"scene": "EMIT-18", "role": "high_projection_change"},
+    {"scene": "EMIT-20", "role": "high_projection_change"},
+    {"scene": "EMIT-02", "role": "no_negative_control"}
+  ],
+  "arms": [
+    {"arm_id": "legacy_lambda_1e-4", "lambda_nn": 0.0001, "role": "legacy baseline"},
+    {"arm_id": "strengthened_lambda_1e-2", "lambda_nn": 0.01, "role": "single preregistered variant"}
+  ],
+  "training": {
+    "family": "R3_global",
+    "rounds": 3,
+    "updates_rounds_2_3": 1500,
+    "learning_rates": {"2": 0.001, "3": 0.0003},
+    "batch_size": 4096,
+    "metric_chunk_size": 32768,
+    "fista_max_iterations": 2000,
+    "base_seed": 20261020,
+    "round_seed_rule": "base_seed + round",
+    "reconstruction_scale": 1000.0,
+    "gradient_clip_norm": 10.0,
+    "qbits": 8,
+    "tf32": false,
+    "torch_threads": 4,
+    "device": "cuda",
+    "loss_formula": "1000 * (MSE(max(M_raw,0) @ A, Y) + lambda_nn * mean(min(M_raw,0)^2))",
+    "lambda_selection_rule": "fixed before seeing stage-two outcomes; 100 times legacy; no sweep and no best-arm cherry-picking"
+  },
+  "receiver": {
+    "projection": "elementwise maximum(M_raw,0)",
+    "raw_endmember_formula": "M_raw = Up @ (sD * (sqrt(p) * inv(Q)[0:p-1,:])) + my",
+    "formal_inverse_backend": "MATLAB single-precision GETRF/GETRI; Python check uses scipy.linalg.inv float32",
+    "negative_tolerance": 1e-09,
+    "zero_norm_abs": 1e-12,
+    "near_zero_rms_abs": 1e-06,
+    "near_zero_relative": 1e-06,
+    "require_matlab_native": true,
+    "max_full_A_abs": 0.0001,
+    "max_sample_X_abs": 0.0002,
+    "max_M_abs": 0.0001
+  },
+  "evaluation": {
+    "bands": 244,
+    "peak_for_psnr": 1.0,
+    "library_top_k": 5,
+    "library_descriptive_sad_deg": 15.0,
+    "library_min_common_bands": 20,
+    "library_min_coverage": 0.8,
+    "reference_is_physical_ground_truth": false,
+    "paired_randomization": "exact two-sided sign-flip test on scene-level paired mean deltas",
+    "bootstrap_repetitions": 5000,
+    "bootstrap_seed": 20261120,
+    "multiplicity": "Holm over the two co-primary endpoints",
+    "co_primary_endpoints": [
+      "raw_negative_squared_energy_fraction",
+      "projected_mean_library_sad_deg"
+    ],
+    "secondary_endpoints": [
+      "negative_fraction",
+      "negative_L1_fraction",
+      "raw_negative_squared_energy_sum",
+      "projection_relative_change",
+      "projection_only_rmse",
+      "raw_and_projected_reference_sad",
+      "reference_simplex_rmse_A",
+      "PSNR",
+      "SAM",
+      "IFC bytes and bpppb"
+    ]
+  },
+  "acceptance": {
+    "engineering": {
+      "expected_completed_runs": 16,
+      "require_all_native_checks": true,
+      "require_raw_and_projected_products": true,
+      "require_input_mask_source_seed_pairing": true,
+      "allow_overwrite_of_source_or_legacy_products": false
+    },
+    "mechanism_support": {
+      "analysis_scenes": 7,
+      "minimum_scenes_with_reduced_raw_negative_squared_energy": 6,
+      "minimum_median_relative_reduction": 0.5
+    },
+    "library_support": {
+      "analysis_scenes": 7,
+      "minimum_scenes_with_improved_projected_mean_library_sad": 5,
+      "minimum_median_sad_reduction_deg": 0.5
+    },
+    "reconstruction_guardrails": {
+      "minimum_median_psnr_delta_db": -0.1,
+      "maximum_allowed_single_scene_psnr_drop_db": 0.5,
+      "maximum_median_sam_increase_deg": 0.2,
+      "maximum_new_zero_or_near_zero_endmembers": 0
+    },
+    "no_negative_control": {
+      "scene": "EMIT-02",
+      "baseline_max_negative_fraction": 0.0,
+      "baseline_max_negative_squared_energy_fraction": 1e-15,
+      "maximum_psnr_drop_db": 0.1,
+      "maximum_projected_mean_library_sad_increase_deg": 1.0
+    },
+    "interpretation": "Meeting these gates supports a larger preregistered confirmation; it does not prove mineral identity or universal superiority. Negative or null results remain valid scientific outcomes."
+  },
+  "assets": {
+    "scene_jobs": "USER_COMPLETE_WORKSPACE/SD37_EMIT/inputs/scene_jobs.json",
+    "source_ifc_root": "inputs/models",
+    "wavelengths": "USER_COMPLETE_WORKSPACE/SD37_EMIT/inputs/waves.npy",
+    "usgs_library_dir": "USER_STAGE1_REVIEW/谱库",
+    "usgs_library_manifest": "USER_STAGE1_REVIEW/谱库/manifest.json",
+    "output_root": "outputs/paired"
+  }
+}

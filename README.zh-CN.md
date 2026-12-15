@@ -1,10 +1,12 @@
-# 论文图表复现
+# DeepRMVSA-InvFlow 编解码与图表复现
 
 **Downlinking representations, not pixels: Analysis-ready onboard compression of hyperspectral Earth observations**
 
 [English README](README.md) · [复现指南](docs/reproduction.md) · [引用信息](CITATION.cff)
 
-这是论文配套的私有代码仓库。代码读取归档 Source Data，生成正文 6 张图、补充材料 5 张图，并复算数值表 S2–S13。训练、编解码、独立接收验证和硬件回放属于其他实验流程。
+仓库提供 IFC1 编码器与解码器、残差编解码、评估脚本和合成示例。先运行 `python verify_package.py` 检查代码包，再按[编解码示例](codec/README.md)测试 MATLAB 编解码、Python 独立接收、CPU 配对优化和残差重建。合成示例只检查程序功能，论文中的观测结果来自独立实验。
+
+图表流程导出原稿图 1 的矢量示意图，使用归档数据重新绘制其余 10 幅图并复算数值表 S2–S13。配套数据另行提供，Zenodo 标识符为 `10.5281/zenodo.25146490`。DOI 注册前请通过作者提供的审稿渠道获取数据。
 
 ## 从哪里开始
 
@@ -27,7 +29,7 @@ python scripts/Fig1_method.py --output-dir outputs_demo --dpi 144
 
 ## 复现正文和补充材料图表
 
-解压与本版代码配套的 `DeepRMVSA_SourceData_65项.zip`。将 `--data-root` 指向解压出的 **`SourceData` 文件夹**。如果它在别的位置，把示例中的路径改成实际位置。
+解压与本版代码配套的 `DeepRMVSA_SourceData.zip`。将 `--data-root` 指向解压出的 **`SourceData` 文件夹**。如果它在别的位置，把示例中的路径改成实际位置。
 
 ```sh
 python reproduce.py --data-root ./SourceData --output-dir ./outputs --dpi 144

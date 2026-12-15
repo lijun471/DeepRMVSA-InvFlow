@@ -13,7 +13,7 @@ SourceData/
   registered_containers/  # Full-scene products and thumbnail arrays
 ```
 
-The [figure-to-source map](figure-sources.csv) points to the primary archived inputs. Supplementary Section S10 in the manuscript explains the SD identifiers and inventory conventions. The checksums identify the archived snapshot used for this workflow.
+The [figure-to-source map](figure-sources.csv) points to the primary archived inputs. Supplementary Section S10 describes the inventory. The file `SourceData/SourceData_65项索引.csv` maps individual SD labels to locations and checksums. The checksums identify the archived snapshot used for this workflow.
 
 ## Run from the repository root
 
@@ -29,7 +29,7 @@ Each run requires a new output directory outside the input tree. Figure PDF and 
 
 ## Read the outputs
 
-- **Main figures.** Fig. 1 is a method schematic. Fig. 2 uses full-scene and ROI products from the archive. Fig. 3 uses synthetic ground truth, external L2B support and a same-data EMIT reference. Figs. 4–6 report scaling and bytes, rate–distortion and quantization, and hardware measurements respectively.
+- **Main figures.** Fig. 1 exports the supplied vector schematic from `assets/Fig1_method.pdf` and rasterizes the PNG with PyMuPDF. An editable redrawing with a different layout is available via `python scripts/Fig1_editable.py --output-dir outputs_editable --dpi 144`. Fig. 2 uses full-scene and ROI products from the archive. Fig. 3 uses synthetic ground truth, external L2B support and a same-data EMIT reference. Figs. 4–6 report scaling and bytes, rate–distortion and quantization, and hardware measurements respectively.
 - **SI figures.** Figs. S1–S5 cover synthetic scaling, noise and receive checks, reference diagnostics, the native EMIT scene browser and paired ablations.
 - **EMIT scene sets.** Fig. 2 uses the lower-median and lower-quartile R3 PSNR display scenes within the fixed development cohort. Fig. 3c is an agreement diagnostic within that cohort. SD4 separately records the 30 exploratory pushbroom scenes and identifies the 20 with the highest measured PSNR.
 - **Rate–distortion.** HySpecNet-11k easy/hard labels follow the dataset's split terminology. Ledger files are used at their archived aggregation level. Paired gains, interval estimates and tail counts use the available paired records.

@@ -2,13 +2,17 @@
 
 Run from the repository root after installing `requirements.txt`.
 
+## Codec checks
+
+See the [codec examples](../codec/README.md) for the MATLAB and Python commands.
+
 ## Method schematic
 
 ```sh
 python scripts/Fig1_method.py --output-dir outputs_demo --dpi 144
 ```
 
-This self-contained example exports `Fig1_method.pdf` and `Fig1_method.png`.
+This example uses the manuscript vector source and exports `Fig1_method.pdf` and `Fig1_method.png`.
 
 ## Rate–distortion and quantization figure
 

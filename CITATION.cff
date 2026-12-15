@@ -1,7 +1,7 @@
 cff-version: 1.2.0
-message: "Please cite this repository for the reproduction code and the accompanying manuscript for the research results."
+message: "Please cite this repository for the software and the accompanying manuscript for the research results."
 type: software
-title: "Downlinking representations, not pixels: Analysis-ready onboard compression of hyperspectral Earth observations — figure and table reproduction code"
+title: "Downlinking representations, not pixels: Analysis-ready onboard compression of hyperspectral Earth observations — DeepRMVSA-InvFlow software and reproduction workflows"
 authors:
   - family-names: Li
     given-names: Jun

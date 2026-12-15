@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DeepRMVSA stage-two scene jobs",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["scene", "H", "W", "p", "input", "valid", "valid_pixels"],
+    "properties": {
+      "scene": {"type": "string", "pattern": "^EMIT-(02|03|04|09|13|17|18|20)$"},
+      "H": {"type": "integer", "minimum": 1},
+      "W": {"type": "integer", "minimum": 1},
+      "p": {"type": "integer", "const": 12},
+      "hidden": {"type": "integer", "const": 32},
+      "input": {"type": "string", "description": "little-endian float32 N x 244 radiance file; N=H*W"},
+      "valid": {"type": "string", "description": "uint8 mask with N entries"},
+      "valid_pixels": {"type": "integer", "minimum": 1},
+      "source_ifc": {"type": "string", "description": "frozen IFC1 q8 source stream"},
+      "source_ifc_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+      "input_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+      "valid_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+      "reference_prefix": {"type": "string", "description": "prefix of same-data RMVSA _M.mat and N x p _A.f64; not physical ground truth"},
+      "wavelengths": {"type": "string", "description": "float .npy vector with 244 wavelengths"},
+      "metadata": {"type": "string"},
+      "role": {"type": "string", "enum": ["high_projection_change", "no_negative_control"]}
+    },
+    "additionalProperties": true
+  }
+}

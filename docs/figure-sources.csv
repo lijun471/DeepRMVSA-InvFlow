@@ -1,5 +1,5 @@
 图件,生成脚本,主要输入数据,数据类型与备注
-Fig1_method,scripts/Fig1_method.py,无观测输入,矢量示意图；保留one forward pass和guarded acceptance
+Fig1_method,scripts/Fig1_method.py,assets/Fig1_method.pdf,原稿矢量示意图导出。另有可编辑的重绘脚本 Fig1_editable.py
 Fig2_EMIT_decoded_products,scripts/Fig2_EMIT_decoded_products.py,registered_containers/Fig2_EMIT-07_全景像元.zip；registered_containers/Fig2_EMIT-05_全景像元.zip；figure_source_data/Fig2_场景与显示参数.csv；figure_source_data/Fig2c_EMIT07_端元光谱.csv；figure_source_data/Fig2c_EMIT07_SAD与端元匹配.csv,真实逐像元产品与归档端元光谱；不得用汇总CSV替代
 Fig3_analysis_products,scripts/Fig3_analysis_products.py,analysis_ledgers/SD42_synthetic_product_metrics.csv；SD5_emit_l2b_calibrated_tests.csv；SD37_emit_20_scene_development_metrics.csv,合成GT；外部L2B；EMIT-20 same-data参考诊断
 Fig4_scale_rate,scripts/Fig4_scale_rate.py,analysis_ledgers/SD1_emit_native_scene_metrics.csv；SD39_synthetic_scale_metrics.csv；SD37_emit_20_scene_development_metrics.csv,真实字节；尺度测量；R3/R5工作点

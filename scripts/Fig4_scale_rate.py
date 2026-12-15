@@ -45,7 +45,7 @@ def build_figure(data_root):
         ax.scatter(x.mean(),y.mean(),s=145,marker="*",color=col,edgecolor="white",lw=0.7)
     ax.set_xscale("log"); ax.set_xlabel("Complete-container rate (bpppb)"); ax.set_ylabel("PSNR (dB)")
     ratio=summary["R5"][0]/summary["R3"][0]
-    ax.text(0.26,0.94,f"Frozen 20-scene development cohort\nR3: {summary['R3'][1]:.3f} dB at {summary['R3'][0]:.3e} bpppb\nR5: {summary['R5'][1]:.3f} dB at {summary['R5'][0]:.5f} bpppb\nR5 mean rate ≈ {ratio:.0f}× R3",
+    ax.text(0.26,0.94,f"Fixed 20-scene EMIT development cohort\nR3: {summary['R3'][1]:.3f} dB at {summary['R3'][0]:.3e} bpppb\nR5: {summary['R5'][1]:.3f} dB at {summary['R5'][0]:.5f} bpppb\nR5 mean rate ≈ {ratio:.0f}× R3",
             transform=ax.transAxes,fontsize=7.5,va="top")
     ax.legend(frameon=False,ncol=2,loc="lower right",title="Points: scenes; stars: means",title_fontsize=7,fontsize=7); clean(ax)
     fig.subplots_adjust(left=0.085,right=0.98,top=0.91,bottom=0.10,hspace=0.48,wspace=0.29)

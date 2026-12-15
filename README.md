@@ -4,12 +4,19 @@
 
 [中文说明](README.zh-CN.md) · [Reproduction guide](docs/reproduction.md) · [Citation](CITATION.cff)
 
-This private repository accompanies the DeepRMVSA-InvFlow manuscript. The workflow regenerates the six main figures, five supplementary figures and numerical Tables S2–S13 from the archived Source Data. It renders the saved results and recomputes the table summaries. Training, codec execution, native receiver validation and hardware replay are outside this workflow.
+DeepRMVSA-InvFlow provides the IFC1 encoder and decoder, evaluation scripts, a residual codec and runnable examples. The figure and table workflow reads archived outputs. Run the separate codec examples to test encoding and decoding without downloading the archived dataset.
+
+## Start here
+
+Run `python verify_package.py` to verify the checked-out files. For a complete round trip, follow the [codec examples](codec/README.md). They include MATLAB encoding, an independent Python receiver, two CPU optimization runs and an IFR2 residual check. The synthetic examples test the software. They do not reproduce the numerical claims from the observational campaigns.
+
+The [reproduction guide](docs/reproduction.md) explains how to render the original Fig. 1 schematic, regenerate the other ten figures and recompute numerical Tables S2–S13 from Source Data. The full data archive is distributed separately under its own terms. The assigned Zenodo identifier is `10.5281/zenodo.25146490`. Before registration, use the review access supplied by the authors.
 
 ## Repository structure
 
 | Path | Contents |
 | --- | --- |
+| [codec/](codec/README.md) | IFC1, residual coding, synthetic tests and receiver checks |
 | [`reproduce.py`](reproduce.py) | Verify the input archive and run the figure and table workflow |
 | [`scripts/`](scripts/) | Individual figure scripts, shared styling and the figure runner |
 | [`tools/`](tools/) | Source Data verification and SI table calculations |
@@ -26,7 +33,7 @@ python -m pip install -r requirements.txt
 
 ## Quick start
 
-Render the method schematic with no observational data. The command writes `Fig1_method.pdf` and `Fig1_method.png` to `outputs_demo`.
+Export the supplied vector method schematic with no observational data. The command writes `Fig1_method.pdf` and `Fig1_method.png` to `outputs_demo`.
 
 ```sh
 python scripts/Fig1_method.py --output-dir outputs_demo --dpi 144
@@ -34,7 +41,7 @@ python scripts/Fig1_method.py --output-dir outputs_demo --dpi 144
 
 ## Reproduce the manuscript figures and SI tables
 
-Extract the matching `DeepRMVSA_SourceData_65项.zip` archive. Point `--data-root` at the extracted **`SourceData` directory**. Adjust the path below to match your extraction location.
+Extract the matching `DeepRMVSA_SourceData.zip` archive. Point `--data-root` at the extracted **`SourceData` directory**. Adjust the path below to match your extraction location.
 
 ```sh
 python reproduce.py --data-root ./SourceData --output-dir ./outputs --dpi 144
